@@ -36,6 +36,3 @@ All random steps use `random_state=42`, so the results can be repeated. Small di
 Bhat, M.A. (n.d.) *Airline Passenger Satisfaction*. Licence: CC0 (Public Domain).
 https://www.kaggle.com/datasets/mysarahmadbhat/airline-passenger-satisfaction
 
-## Use of generative AI
-
-Claude (Anthropic) helped to write and check the code and comments. The full declaration is in Section 1.3 of the report.
